@@ -1,0 +1,13 @@
+# 游戏存档（不应上传）
+.progress
+
+# macOS 系统文件
+.DS_Store
+
+# 临时文件
+*.tmp
+*.log
+
+# 沙盒数据目录（运行时生成）
+data/level*_sandbox/
+.claude
